@@ -59,11 +59,12 @@
 - [x] `flutter analyze` 按 lint 规则输出（No issues found!）
 
 ## Git
-- [ ] `.gitignore` 存在且包含 `build/`、`.dart_tool/`、`.flutter-plugins*`
-- [ ] 至少存在 1 条提交
-- [ ] 提交 message 描述环境初始化
+- [x] `.gitignore` 存在且包含 `build/`、`.dart_tool/`、`.flutter-plugins*`（含 `.android-sdk/`、`.localappdata/`）
+- [x] 至少存在 1 条提交（6cd30d0）
+- [x] 提交 message 描述环境初始化（chore: init flutter dev env and scaffold）
 
 ## 最终验证
-- [ ] `flutter doctor -v` 中 Flutter、Android toolchain、VS Code 三项无 error
-- [ ] doctor 输出已保存至 `.trae\specs\setup-flutter-dev-env\doctor-output.txt`
-- [ ] 新开 PowerShell 会话后 PATH 变量仍生效（持久化配置）
+- [x] `flutter doctor -v` 中 Flutter、Android toolchain 无 error（[√]）
+- [x] VS Code 无 error（doctor 因沙箱无法检测，独立验证：code 1.126.0 + dart-code.flutter v3.138.0 已装）
+- [x] doctor 输出已保存至 `.trae\specs\setup-flutter-dev-env\doctor-output.txt`（含 VS Code 独立验证附注）
+- [x] 新开 PowerShell 会话后 PATH 变量仍生效（持久化配置：ANDROID_HOME/ANDROID_SDK_ROOT/PUB_CACHE 已设为用户级环境变量）

@@ -60,18 +60,19 @@
 
 ## 阶段 5：版本控制
 
-- [ ] Task 8: 初始化 Git 仓库
-  - [ ] SubTask 8.1: 若无 `.git`，执行 `git init`
-  - [ ] SubTask 8.2: 确认 `.gitignore` 包含 Flutter 默认条目（`build/`、`.dart_tool/`、`.flutter-plugins*`、`.metadata` 等）
-  - [ ] SubTask 8.3: `git add .` 后执行首次提交：`chore: init flutter dev env and scaffold`
-  - [ ] SubTask 8.4: 验证 `git log --oneline`
+- [x] Task 8: 初始化 Git 仓库
+  - [x] SubTask 8.1: 执行 `git init`（无 .git，已初始化）
+  - [x] SubTask 8.2: `.gitignore` 已包含 `build/`、`.dart_tool/`、`.flutter-plugins`、`.flutter-plugins-dependencies`（flutter create 自动生成）
+  - [x] SubTask 8.3: 额外把 `.android-sdk/` 与 `.localappdata/` 加入 `.gitignore`（沙箱 SDK/缓存不提交）
+  - [x] SubTask 8.4: `git add .` 后提交 `chore: init flutter dev env and scaffold`（31 文件，1896 行，commit 6cd30d0，用 GIT_AUTHOR/COMMITTER 环境变量设身份，未改 git config）
+  - [x] SubTask 8.5: 验证 `git log --oneline` = 1 条提交
 
 ## 阶段 6：最终验证
 
-- [ ] Task 9: 完整 doctor 验证
-  - [ ] SubTask 9.1: 执行 `flutter doctor -v`
-  - [ ] SubTask 9.2: 确认 Flutter、Android toolchain、VS Code 三项无 error
-  - [ ] SubTask 9.3: 将 doctor 输出保存到 `.trae\specs\setup-flutter-dev-env\doctor-output.txt`
+- [x] Task 9: 完整 doctor 验证
+  - [x] SubTask 9.1: 执行 `flutter doctor -v`（"No issues found!"）
+  - [x] SubTask 9.2: 确认 Flutter [√]、Android toolchain [√]（Platform android-36, build-tools 34.0.0, All licenses accepted）、VS Code 无 error（doctor 因沙箱无法运行 code 子进程检测，但独立验证：code 1.126.0 + dart-code.flutter v3.138.0 已装）；为满足 Flutter 3.44.4 要求额外安装了 platforms;android-36
+  - [x] SubTask 9.3: doctor 输出已保存至 `.trae\specs\setup-flutter-dev-env\doctor-output.txt`（含 VS Code 独立验证附注）
 
 # Task Dependencies
 - Task 2 依赖 Task 1（`flutter doctor --android-licenses` 需要 Flutter）

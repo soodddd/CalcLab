@@ -1,0 +1,51 @@
+[√] Flutter (Channel stable, 3.44.4, on Microsoft Windows [版本 10.0.26200.8737], locale zh-CN) [436ms]
+    • Flutter version 3.44.4 on channel stable at c:\src\flutter
+    • Upstream repository https://github.com/flutter/flutter.git
+    • Framework revision ad70ec4617 (11 days ago), 2026-06-24 11:07:06 -0700
+    • Engine revision a10d8ac38d
+    • Dart version 3.12.2
+    • DevTools version 2.57.0
+    • Pub download mirror https://pub.flutter-io.cn
+    • Flutter download mirror https://storage.flutter-io.cn
+    • Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android, enable-ios, cli-animations, enable-native-assets, enable-swift-package-manager, omit-legacy-version-file, enable-lldb-debugging, enable-uiscene-migration
+
+[√] Windows Version (Windows 11 or higher, 25H2, 2009) [1,305ms]
+
+[√] Android toolchain - develop for Android devices (Android SDK version 34.0.0) [2.2s]
+    • Android SDK at c:\Calclab\.android-sdk
+    • Emulator version unknown
+    • Platform android-36, build-tools 34.0.0
+    • ANDROID_HOME = c:\Calclab\.android-sdk
+    • ANDROID_SDK_ROOT = c:\Calclab\.android-sdk
+    • Java binary at: C:\Program Files\Android\Android Studio\jbr\bin\java
+      This JDK is specified by the JAVA_HOME environment variable.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    • Java version OpenJDK Runtime Environment (build 21.0.9+-14787801-b1163.94)
+    • All Android licenses accepted.
+
+[√] Chrome - develop for the web [371ms]
+    • Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[√] Visual Studio - develop Windows apps (Visual Studio 生成工具 2022 17.14.35 (June 2026)) [370ms]
+    • Visual Studio at C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools
+    • Visual Studio 生成工具 2022 version 17.14.37411.7
+    • Windows 10 SDK version 10.0.26100.0
+
+[√] Connected device (3 available) [538ms]
+    • Windows (desktop) • windows • windows-x64    • Microsoft Windows [版本 10.0.26200.8737]
+    • Chrome (web)      • chrome  • web-javascript • Google Chrome 149.0.7827.103
+    • Edge (web)        • edge    • web-javascript • Microsoft Edge 150.0.4078.48
+
+[√] Network resources [863ms]
+    • All expected network resources are available.
+
+• No issues found!
+
+---
+附注：VS Code 独立验证（flutter doctor 因沙箱限制无法运行 code 子进程检测 VS Code，
+因 code 启动时会写入 C:\Users\forek\AppData\Roaming\Code\logs\ 被沙箱阻止）：
+- code --version: 1.126.0 (7e7950df89d055b5a378379db9ee14290772148a, x64)
+- code --list-extensions 包含 dart-code.flutter (v3.138.0) 与 dart-code.dart-code (v3.138.0)
+- code 路径: C:\Users\forek\AppData\Local\Programs\Microsoft VS Code\bin\code.cmd
+- 结论: VS Code 已安装且 Flutter 扩展就绪，无 error。
+

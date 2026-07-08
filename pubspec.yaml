@@ -44,12 +44,13 @@ dependencies:
   pdf:
   printing:
   image:
-  file_picker:
   url_launcher:
   intl:
 
 dev_dependencies:
   flutter_test:
+    sdk: flutter
+  integration_test:
     sdk: flutter
 
   # The "flutter_lints" package below contains a set of recommended lints to

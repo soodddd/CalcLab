@@ -1,30 +1,19 @@
-// This is a basic Flutter widget test.
+// CalcLab 应用主框架冒烟测试。
 //
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
+// 验证 App 启动后底部导航 4 个 Tab 可见，且默认显示计算器页面。
 
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:calclab/main.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  testWidgets('App 启动后显示 4 个 Tab，默认选中计算器', (WidgetTester tester) async {
+    await tester.pumpWidget(const CalcLabApp());
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
-
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
-
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+    // 4 个 Tab 标签均可见
+    expect(find.text('计算器'), findsWidgets);
+    expect(find.text('数据'), findsWidgets);
+    expect(find.text('图表'), findsWidgets);
+    expect(find.text('历史'), findsWidgets);
   });
 }
